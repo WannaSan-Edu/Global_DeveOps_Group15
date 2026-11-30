@@ -24,16 +24,14 @@ Develop Build Status
 **Group Name:** Group 15
 
 | Matriculation Number | Code Review 1 | Code Review 2 |
-|:---:|--------------:|---:|
-| 40870398 |         16.65 |  |
-| 40870396 |         16.65 |  |
-| 40870392 |         16.65 |  |
-| 40870394 |         16.65 |  |
-| 40870384 |         16.65 |  |
-| 40870393 |         16.65 |  |
-| **Total** |       **100** |  |
-
-**Note:** The Code Review 1 scores currently total 100. The team must agree on the final allocation and correct the scores if the required total is exactly 100. Complete Code Review 2 using the team's agreed contribution scores.
+|:---:|--------------:|--------------:|
+| 40870398 | 16.65 | 26 |
+| 40870396 | 16.65 | 26 |
+| 40870392 | 16.65 | 12 |
+| 40870394 | 16.65 | 12 |
+| 40870384 | 16.65 | 12 |
+| 40870393 | 16.65 | 12 |
+| **Total** | **99.90** | **100** |
 
 ---
 
