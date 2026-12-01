@@ -178,40 +178,40 @@ Replace the placeholders with the actual verified results before submission.
 
 Save the screenshots in `Report_Result/img/` and use the matching filenames below. Replace each `[Yes/No]` with the actual result after testing.
 
-| ID | Name | Met | Screenshot                           |
-|---|---|---|--------------------------------------|
+| ID | Name | Met   | Screenshot                           |
+|---|---|-------|--------------------------------------|
 | US01 | All countries worldwide, ordered by population from largest to smallest | [Yes] | ![US01](Report_Result/img/US_01.jpg) |
 | US02 | All countries in a selected continent, ordered by population | [Yes] | ![US02](Report_Result/img/US_02.jpg) |
 | US03 | All countries in a selected region, ordered by population | [Yes] | ![US03](Report_Result/img/US_03.jpg) |
-| US04 | Top N most populated countries worldwide | [No] |                                      |
-| US05 | Top N most populated countries in a selected continent | [No] |                                      |
-| US06 | Top N most populated countries in a selected region | [No] |                                      |
+| US04 | Top N most populated countries worldwide | [Yes] | ![US04](Report_Result/img/US_04.jpg) |
+| US05 | Top N most populated countries in a selected continent | [Yes] | ![US05](Report_Result/img/US_05.jpg) |
+| US06 | Top N most populated countries in a selected region | [Yes] | ![US06](Report_Result/img/US_06.jpg) |
 | US07 | All cities worldwide, ordered by population | [Yes] | ![US07](Report_Result/img/US_07.jpg) |
 | US08 | All cities in a selected continent, ordered by population | [Yes] | ![US08](Report_Result/img/US_08.jpg) |
 | US09 | All cities in a selected region, ordered by population | [Yes] | ![US09](Report_Result/img/US_09.jpg) |
-| US10 | All cities in a selected country, ordered by population | [No] |                                      |
-| US11 | All cities in a selected district, ordered by population | [No] |                                      |
-| US12 | Top N most populated cities worldwide | [No] |                                      |
+| US10 | All cities in a selected country, ordered by population | [Yes] | ![US10](Report_Result/img/US_10.jpg) |
+| US11 | All cities in a selected district, ordered by population | [Yes] | ![US11](Report_Result/img/US_11.jpg) |
+| US12 | Top N most populated cities worldwide | [Yes] | ![US12](Report_Result/img/US_12.jpg) |
 | US13 | Top N most populated cities in a selected continent | [Yes] | ![US13](Report_Result/img/US_13.jpg) |
 | US14 | Top N most populated cities in a selected region | [Yes] | ![US14](Report_Result/img/US_14.jpg) |
 | US15 | Top N most populated cities in a selected country | [Yes] | ![US15](Report_Result/img/US_15.jpg) |
-| US16 | Top N most populated cities in a selected district | [No] |                                      |
+| US16 | Top N most populated cities in a selected district | [Yes] | ![US16](Report_Result/img/US_16.jpg) |
 | US17 | All capital cities worldwide, ordered by population | [Yes] | ![US17](Report_Result/img/US_17.jpg) |
 | US18 | All capital cities in a selected continent, ordered by population | [Yes] | ![US18](Report_Result/img/US_18.jpg) |
 | US19 | All capital cities in a selected region, ordered by population | [Yes] | ![US19](Report_Result/img/US_19.jpg) |
-| US20 | Top N most populated capital cities worldwide | [No] |                                      |
-| US21 | Top N most populated capital cities in a selected continent | [No] |                                      |
-| US22 | Top N most populated capital cities in a selected region | [No] |                                      |
-| US23 | Population breakdown by continent, including city and non-city populations and percentages | [No] |                                      |
-| US24 | Population breakdown by region, including city and non-city populations and percentages | [No] |                                      |
+| US20 | Top N most populated capital cities worldwide | [Yes] | ![US20](Report_Result/img/US_20.jpg) |
+| US21 | Top N most populated capital cities in a selected continent | [Yes] | ![US21](Report_Result/img/US_21.jpg) |
+| US22 | Top N most populated capital cities in a selected region | [Yes] | ![US22](Report_Result/img/US_22.jpg) |
+| US23 | Population breakdown by continent, including city and non-city populations and percentages | [Yes] | ![US23](Report_Result/img/US_23.jpg) |
+| US24 | Population breakdown by region, including city and non-city populations and percentages | [Yes] | ![US24](Report_Result/img/US_24.jpg) |
 | US25 | Population breakdown by country, including city and non-city populations and percentages | [Yes] | ![US25](Report_Result/img/US_25.jpg) |
 | US26 | Total world population | [Yes] | ![US26](Report_Result/img/US_26.jpg) |
-| US27 | Total population of a selected continent | [No] |                                      |
-| US28 | Total population of a selected region | [No] |                                      |
+| US27 | Total population of a selected continent | [Yes] | ![US27](Report_Result/img/US_27.jpg) |
+| US28 | Total population of a selected region | [Yes] | ![US28](Report_Result/img/US_28.jpg) |
 | US29 | Total population of a selected country | [Yes] | ![US29](Report_Result/img/US_29.jpg) |
 | US30 | Total population of a selected district | [Yes] | ![US30](Report_Result/img/US_30.jpg) |
-| US31 | Total population of a selected city | [No] |    |
-| US32 | Population speaking Chinese, English, Hindi, Spanish, and Arabic, including percentages of the world population | [No] |    |
+| US31 | Total population of a selected city | [Yes] | ![US31](Report_Result/img/US_31.jpg) |
+| US32 | Population speaking Chinese, English, Hindi, Spanish, and Arabic, including percentages of the world population | [Yes] | ![US32](Report_Result/img/US_32.jpg) |
 
 **Evidence requirements:**
 
