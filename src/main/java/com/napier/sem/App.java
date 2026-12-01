@@ -230,7 +230,7 @@ public class App {
                 ViewPopulationOfSelectedCity_US31 us31 =
                         new ViewPopulationOfSelectedCity_US31(con);
 
-                us31.run("Yangon", "Myanmar");
+                us31.run("Rangoon (Yangon)", "Myanmar");
             });
 
             // US32: View Population by Language.
