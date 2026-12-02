@@ -12,6 +12,9 @@ Describe the problem clearly.
 ## Related User Story
 US Number:
 
+## Related Components
+- 
+
 ## Steps to Reproduce
 1.
 2.
@@ -24,17 +27,7 @@ Describe what should happen.
 Describe what actually happened.
 
 ## Screenshots
-Attach screenshots showing the problem.
+Attach screenshots showing the error.
 
-## Environment
-- Operating System:
-- Java Version:
-- MySQL Version:
-- Docker Version:
-- Git Branch:
-
-## Error Logs
-Provide relevant error messages.
-
-## Additional Information
-Add any other relevant details.
+## Status
+Open - Requires investigation.
